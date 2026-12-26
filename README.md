@@ -6,7 +6,7 @@ Black minimalistic palemoon theme with cyan accents, based on Servail's [blackmo
 One color, no round corners, almost no light. Extremely compact and easy on eyes. Very useful with linear gamma.
 
 ## Building
-Simply download the contents of the "src" folder and pack the contents into a .zip file. Then, rename the file to .xpi and drag into the browser.
+Simply pack the contents of the "src/cyanmoon@dcfuksurmom" folder into a .zip file. Then, rename the file to .xpi and drag into the browser.
 
 ## Download
 You can grab the latest release from the Releases section of this repository

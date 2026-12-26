@@ -8,8 +8,8 @@
     xmlns:em="http://www.mozilla.org/2004/em-rdf#">
 
   <Description about="urn:mozilla:install-manifest">
-    <em:id>blackmoon@servail-pm</em:id>
-    <em:version>0.2</em:version>
+    <em:id>cyanmoon@dcfuksurmom</em:id>
+    <em:version>0.3</em:version>
     <em:name>Cyan Moon</em:name>
     <em:description>Black minimalistic theme with cyan accents, based on Servail's "blackmoon".</em:description>
     <em:creator>DCFUKSURMOM</em:creator>
@@ -27,7 +27,7 @@
         <!-- Pale Moon -->
         <em:id>{8de7fcbb-c55c-4fbe-bfc5-fc555c87dbc4}</em:id>
         <em:minVersion>28.0</em:minVersion>
-        <em:maxVersion>34.*</em:maxVersion>
+        <em:maxVersion>35.*</em:maxVersion>
       </Description>
     </em:targetApplication>
   </Description>
